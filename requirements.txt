@@ -1,0 +1,4 @@
+# Employee Management System Dependencies
+# No external dependencies required - uses Python standard library only
+# sqlite3 is included with Python
+# datetime is included with Python

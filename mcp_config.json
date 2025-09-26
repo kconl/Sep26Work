@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "sqlite-python": {
+      "command": "python",
+      "args": ["mcp_sqlite_server.py"],
+      "cwd": "C:\\Users\\Keega\\Desktop\\Sep26Work",
+      "env": {
+        "SQLITE_DB_PATH": "C:\\Users\\Keega\\Desktop\\Sep26Work\\employees.db"
+      }
+    }
+  }
+}
